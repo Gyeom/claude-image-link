@@ -1,0 +1,20 @@
+{
+  "name": "image-link",
+  "version": "1.0.0",
+  "description": "Make pasted images clickable in Claude Code",
+  "author": "42dot",
+  "repository": "https://github.com/42dot/claude-image-link",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 $PLUGIN_DIR/hooks/userpromptsubmit.py"
+          }
+        ]
+      }
+    ]
+  }
+}

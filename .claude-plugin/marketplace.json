@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "image-link",
+  "owner": {
+    "name": "42dot",
+    "email": "your-email@42dot.ai"
+  },
+  "plugins": [
+    {
+      "name": "image-link",
+      "source": "./",
+      "description": "Make pasted images clickable in Claude Code. Saves images and provides Cmd+click paths.",
+      "version": "1.0.0",
+      "author": "42dot",
+      "category": "productivity",
+      "keywords": ["image", "preview", "clipboard", "screenshot"],
+      "repository": "https://github.com/42dot/claude-image-link"
+    }
+  ]
+}
